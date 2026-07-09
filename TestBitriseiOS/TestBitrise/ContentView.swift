@@ -17,6 +17,10 @@ struct ContentView: View {
             
             Text("Mahfuz ")
                 .font(.caption)
+            
+            Text("Mahfuz ")
+                .font(.title)
+
         }
         .padding()
     }
